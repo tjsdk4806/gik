@@ -14,6 +14,101 @@
     <meta property="og:image" content="https://tjsdk4806.github.io/gik/images/common/og-image.png" />
     <meta property="og:url" content="https://tjsdk4806.github.io/gik/" />
     <meta property="og:site_name" content="Gik" />
+    <link rel="shortcut icon" href="../images/common/favicon.png" type="images/x-icon" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=home"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
   </head>
-  <body></body>
+  <body>
+    <header class="header">
+      <div class="top-bar">
+        <ul class="bar">
+          <div class="home">
+            <img class="home-img" src="../images/common/home.png" alt="" />
+            <li><a href="">HOME</a></li>
+          </div>
+          <li><a href="">KOR</a></li>
+          <li><a href="">ENG</a></li>
+          <li><a href="">CHN</a></li>
+          <li><a href="">CONTACT US</a></li>
+        </ul>
+      </div>
+      <h1 class="logo">
+        <a href=""><img src="../images/common/logo.png" alt="" class="white" /></a>
+      </h1>
+      <nav class="gnb">
+        <ul class="list">
+          <li>
+            <a href="" class="depth01">ABOUT US</a>
+            <ul class="sub">
+              <li><a href="">About GIK</a></li>
+              <li><a href="">회사문화</a></li>
+              <li><a href="">회사전경</a></li>
+              <li><a href="">회사연혁</a></li>
+              <li><a href="">글로벌</a></li>
+              <li><a href="">오시는길</a></li>
+            </ul>
+          </li>
+
+          <li>
+            <a href="" class="depth01">PARTNER</a>
+            <ul class="sub">
+              <li><a href="">대한생명바이오</a></li>
+              <li><a href="">원광한방생활건강</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="" class="depth01">BRANDS</a>
+            <ul class="sub">
+              <li><a href="">GIK</a></li>
+              <li><a href="">MellDream</a></li>
+              <li><a href="">C'C1</a></li>
+              <li><a href="">RKR</a></li>
+              <li><a href="">E'CLOT</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="" class="depth01">NEWS</a>
+            <ul class="sub">
+              <li><a href="">홍보자료</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="" class="depth01">CUSTOMER</a>
+            <ul class="sub">
+              <li><a href="">문의</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <div class="main-visual">
+      <ul class="swiper-wrapper">
+        <li class="swiper-slide visual01"></li>
+        <li class="swiper-slide visual02"></li>
+        <li class="swiper-slide visual03"></li>
+      </ul>
+    </div>
+    <script>
+      const pipeSlider = new Swiper(".main-visual .wrapper", {
+        effect: "fade",
+        loop: true,
+        navigation: {
+          nextEl: ".main-visual .btn-next ",
+          prevEl: ".main-visual .btn-prev",
+        },
+      });
+    </script>
+  </body>
 </html>
