@@ -146,8 +146,7 @@ body {
 }
 
 .section01 .main-txt {
-  margin-top: 70px;
-  margin-bottom: 40px;
+  margin-top: 60px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -169,12 +168,15 @@ body {
   gap: 40px;
   margin: 0 300px;
 }
+.section01 .main-img li:hover img {
+  transform: scale(1.1);
+}
+.section01 .main-img li .img-box {
+  overflow: hidden;
+}
 .section01 .main-img li img {
   margin-bottom: 20px;
   transition: all 0.25s ease;
-}
-.section01 .main-img li img:hover {
-  transform: scale(1.1);
 }
 .section01 .main-img P {
   padding-left: 10px;
@@ -192,7 +194,6 @@ body {
 
 .section02 {
   position: relative;
-  height: 300px;
 }
 .section02 img {
   width: 100%;
@@ -218,7 +219,6 @@ body {
   margin-bottom: 35px;
 }
 .section02 a {
-  z-index: 15;
   font-size: 15px;
   font-weight: 400;
   background-color: transparent;
@@ -235,13 +235,17 @@ body {
   display: flex;
   justify-content: center;
   position: relative;
-  padding-top: 450px;
+  padding-top: 170px;
   padding-bottom: 170px;
 }
 .section03 .map {
+  margin-right: 170px;
+  justify-content: center;
+  align-items: center;
   display: flex;
 }
 .section03 .map img {
+  margin-right: 40px;
   width: 550px;
   height: 460px;
 }
@@ -274,5 +278,78 @@ body {
 }
 
 .section04 {
+  display: flex;
+  height: 1020px;
+  position: relative;
   background-color: #f2f2f2;
+  overflow: hidden;
+  width: 100%;
+}
+.section04 li {
+  width: 388px;
+}
+.section04 .swiper-pagination .swiper-pagination-bullet-active {
+  opacity: 1;
+  background: #000;
+}
+.section04 .swiper-button-prev {
+  background-color: #c2c1bb;
+  border-radius: 50px;
+  width: 30px;
+  height: 30px;
+  color: #000;
+  padding: 5px;
+}
+.section04 .swiper-button-next {
+  background-color: #c2c1bb;
+  border-radius: 50px;
+  width: 30px;
+  height: 30px;
+  color: #000;
+  padding: 5px;
+}
+.section04 .img-box {
+  width: 388px;
+  height: 582px;
+  overflow: hidden;
+}
+.section04 .img-box img {
+  transition: all 0.4s ease;
+}
+.section04 .img-box:hover img {
+  transform: scale(1.1);
+}
+.section04 .info-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 80px 0;
+}
+.section04 .info-top h2 {
+  font-size: 40px;
+  font-weight: 700;
+}
+.section04 .info-top p {
+  font-size: 20px;
+  font-weight: 500;
+  color: #888;
+}
+.section04 .info {
+  background-color: #fff;
+  width: 388px;
+  height: 120px;
+}
+.section04 .info .in {
+  margin-left: 20px;
+  padding-top: 20px;
+}
+.section04 .info h2 {
+  font-size: 19px;
+  font-weight: 600;
+}
+.section04 .info p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #888;
 }
