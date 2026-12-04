@@ -17,16 +17,3 @@ window.addEventListener("scroll", () => {
     header.classList.remove("on");
   }
 });
-const btnLanguage = document.querySelector(".btn-language");
-const language = document.querySelector(".language");
-
-btnLanguage.addEventListener("click", () => {
-  language.classList.toggle("on");
-});
-const familyBtn = document.querySelector(".family-btn");
-const familyList = document.querySelector(".family-list");
-
-familyBtn.addEventListener("click", () => {
-  familyBtn.classList.toggle("on");
-  familyList.classList.toggle("on");
-});

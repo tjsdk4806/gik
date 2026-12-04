@@ -8,25 +8,19 @@ body {
   border: 1px solid #f00;
   z-index: 99;
   width: 100%;
-  height: 120px;
+  height: 130px;
   overflow: hidden;
-
+  transition: 0.2s;
   &.on {
-    height: 90px;
-    .top-bar {
-      display: none;
-    }
+    transform: translateY(-30px);
   }
   .top-bar {
     padding-top: 5px;
     width: 100%;
     height: 30px;
     background-color: #000;
-    &.on {
-      display: none;
-    }
     .bar {
-      height: 30x;
+      height: 30px;
       font-size: 11px;
       color: #fff;
       display: flex;
@@ -52,9 +46,13 @@ body {
 
   .logo {
     position: absolute;
-
-    padding-left: 100px;
-    padding-top: 22px;
+    left: 50px;
+    a {
+      display: flex;
+      height: 100px;
+      align-items: center;
+      justify-content: center;
+    }
   }
   .list {
     display: flex;
@@ -79,27 +77,70 @@ body {
   }
 }
 .main-visual {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  overflow: hidden;
   position: relative;
-  .mask {
-    // overflow: hidden;
+  .swiper-pagination {
+    position: absolute;
+    left: 180px;
+    bottom: 300px;
+    width: auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    z-index: 10;
   }
-  .visual01,
-  .visual02,
-  .visual03 {
-    width: 100%;
-    height: 2000px;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+  .info {
+    position: absolute;
+    align-items: center;
+    margin-top: 250px;
+    margin-left: 180px;
+    color: #000;
+    .txt-up {
+      display: flex;
+      margin: 10px 0;
+      font-size: 68px;
+      h2 {
+        font-weight: 700;
+      }
+    }
+    p {
+      font-size: 17px;
+      margin-bottom: 40px;
+    }
+    .btn {
+      color: #fff;
+      padding: 15px 30px;
+      border-radius: 10px;
+      background-color: #000;
+      transition: all 0.25s ease;
+      &:hover {
+        background-color: #2e2e2e;
+      }
+    }
   }
-
-  .visual01 {
-    background-image: url(../images/main/visual01.jpg);
+  .swiper-pagination {
+    left: 850px;
+    top: 650px;
+    .swiper-pagination-bullet {
+      width: 10px;
+      height: 10px;
+      border: 10px solid #000;
+      margin: 0;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .swiper-pagination-bullet-active {
+      opacity: 1;
+      background: #fff;
+      color: #000;
+      transform: scale(1.2);
+    }
   }
-  .visual02 {
-    background-image: url(../images/main/visual02.jpg);
-  }
-  .visual03 {
-    background-image: url(../images/main/visual03.jpg);
+}
+.section01 {
+  > h2 {
   }
 }
