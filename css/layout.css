@@ -12,14 +12,13 @@ body {
   transition: all 0.3s ease;
 }
 .header.active {
-  height: 350px;
+  height: 375px;
   background-color: #fff;
 }
 .header.on {
   transform: translateY(-30px);
 }
 .header .top-bar {
-  padding-top: 5px;
   width: 100%;
   height: 30px;
   background-color: #000;
@@ -75,7 +74,26 @@ body {
   font-size: 16px;
 }
 .header .list .sub li {
-  padding: 3px 0;
+  padding: 6px 0;
+  transition: all 0.25s ease;
+}
+.header .list .sub li:hover {
+  font-weight: 500;
+}
+.header .list .sub li a {
+  display: inline-block;
+}
+.header .list .sub li a::after {
+  content: "";
+  display: block;
+  width: 100%;
+  transform: scaleX(0);
+  height: 1px;
+  background-color: #000;
+  transition: all 0.25s ease;
+}
+.header .list .sub li:hover a::after {
+  transform: scaleX(1);
 }
 
 .main-visual {
@@ -146,7 +164,8 @@ body {
 }
 
 .section01 .main-txt {
-  margin-top: 60px;
+  padding-top: 150px;
+  padding-bottom: 60px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -167,7 +186,7 @@ body {
   align-items: center;
   gap: 40px;
   margin: 0 300px;
-  margin-top: 30px;
+  margin-bottom: 150px;
 }
 .section01 .main-img li:hover img {
   transform: scale(1.1);
@@ -203,7 +222,7 @@ body {
   height: 100%;
 }
 .section02 .txt {
-  top: 200px;
+  top: 250px;
   left: 590px;
   position: absolute;
   display: flex;
@@ -238,11 +257,11 @@ body {
   display: flex;
   justify-content: center;
   position: relative;
-  padding-top: 170px;
-  padding-bottom: 170px;
+  padding-top: 150px;
+  padding-bottom: 150px;
 }
 .section03 .map {
-  margin-right: 170px;
+  margin-right: 150px;
   justify-content: center;
   align-items: center;
   display: flex;
@@ -282,11 +301,11 @@ body {
 }
 
 .section04 {
-  height: 1150px;
   position: relative;
   background-color: #f2f2f2;
   overflow: hidden;
   width: 100%;
+  height: 100%;
 }
 .section04 .mask {
   width: 1200px;
@@ -294,8 +313,11 @@ body {
   overflow: hidden;
 }
 .section04 .swiper-pagination {
-  margin-bottom: 120px;
+  margin-top: 10px;
+  margin-bottom: 160px;
   background-color: #f2f2f2;
+  bottom: 200px;
+  position: static;
 }
 .section04 .swiper-pagination .swiper-pagination-bullet-active {
   opacity: 1;
@@ -347,7 +369,8 @@ body {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  padding: 80px 0;
+  padding-top: 150px;
+  padding-bottom: 80px;
 }
 .section04 .info-top h2 {
   font-size: 40px;
@@ -377,9 +400,12 @@ body {
   color: #888;
 }
 
-.section05 .container {
-  position: relative;
+.section05 {
   background-color: #f2f2f2;
+}
+.section05 .container {
+  background-color: #f2f2f2;
+  position: relative;
 }
 .section05 .container .bn-img {
   position: absolute;
@@ -426,4 +452,82 @@ body {
   background-color: #000;
   color: #fff;
   border-color: #363636;
+}
+
+.footer {
+  top: 330px;
+  height: 280px;
+  background-color: #f2f2f2;
+  position: relative;
+}
+.footer .flogo {
+  position: absolute;
+  top: 80px;
+  left: 320px;
+}
+.footer .info {
+  position: absolute;
+  top: 80px;
+  left: 450px;
+}
+.footer .info .list {
+  display: flex;
+}
+.footer .info .list li::after {
+  content: "|";
+  display: inline-block;
+  padding: 0 10px;
+  padding-bottom: 15px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.footer .info .list li:last-child:after {
+  display: none;
+}
+.footer .info .info-box {
+  color: #888;
+  font-size: 14px;
+}
+.footer .info .up {
+  padding-bottom: 5px;
+  display: flex;
+}
+.footer .info .up dt:before {
+  content: "|";
+  display: inline-block;
+  padding: 0 10px;
+}
+.footer .info .up dt:after {
+  content: ":";
+  display: inline-block;
+  padding: 0 10px;
+}
+.footer .info .company {
+  display: flex;
+}
+.footer .info .company dt:before {
+  content: none;
+}
+.footer .info .down {
+  display: flex;
+}
+.footer .info .down dt:after {
+  content: ":";
+  display: inline-block;
+  padding: 0 10px;
+}
+.footer .info .down .mail {
+  display: flex;
+}
+.footer .info .down .mail dt::before {
+  content: "|";
+  display: inline-block;
+  padding: 0 10px;
+}
+.footer .sns {
+  position: absolute;
+  display: flex;
+  right: 300px;
+  top: 80px;
+  gap: 10px;
 }

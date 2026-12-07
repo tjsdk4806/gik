@@ -13,7 +13,7 @@ body {
   overflow: hidden;
   transition: all 0.3s ease;
   &.active {
-    height: 350px;
+    height: 375px;
     background-color: #fff;
     // border: 1px solid #f00;
   }
@@ -21,7 +21,6 @@ body {
     transform: translateY(-30px);
   }
   .top-bar {
-    padding-top: 5px;
     width: 100%;
     height: 30px;
     background-color: #000;
@@ -77,8 +76,28 @@ body {
       padding: 0 30px;
       text-align: center;
       font-size: 16px;
+
       li {
-        padding: 3px 0;
+        padding: 6px 0;
+        transition: all 0.25s ease;
+        &:hover {
+          font-weight: 500;
+        }
+        a {
+          display: inline-block;
+        }
+        a::after {
+          content: "";
+          display: block;
+          width: 100%;
+          transform: scaleX(0);
+          height: 1px;
+          background-color: #000;
+          transition: all 0.25s ease;
+        }
+        &:hover a::after {
+          transform: scaleX(1);
+        }
       }
     }
   }
@@ -150,7 +169,8 @@ body {
 }
 .section01 {
   .main-txt {
-    margin-top: 60px;
+    padding-top: 150px;
+    padding-bottom: 60px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -171,7 +191,7 @@ body {
     align-items: center;
     gap: 40px;
     margin: 0 300px;
-    margin-top: 30px;
+    margin-bottom: 150px;
     li {
       &:hover img {
         transform: scale(1.1);
@@ -210,7 +230,7 @@ body {
   }
 
   .txt {
-    top: 200px;
+    top: 250px;
     left: 590px;
     position: absolute;
     display: flex;
@@ -246,11 +266,11 @@ body {
   display: flex;
   justify-content: center;
   position: relative;
-  padding-top: 170px;
-  padding-bottom: 170px;
+  padding-top: 150px;
+  padding-bottom: 150px;
 
   .map {
-    margin-right: 170px;
+    margin-right: 150px;
     justify-content: center;
     align-items: center;
     display: flex;
@@ -290,19 +310,23 @@ body {
   }
 }
 .section04 {
-  height: 1150px;
   position: relative;
   background-color: $bg-color;
   overflow: hidden;
   width: 100%;
+  height: 100%;
+
   .mask {
     width: 1200px;
     margin: auto;
     overflow: hidden;
   }
   .swiper-pagination {
-    margin-bottom: 120px;
+    margin-top: 10px;
+    margin-bottom: 160px;
     background-color: $bg-color;
+    bottom: 200px;
+    position: static;
     .swiper-pagination-bullet-active {
       opacity: 1;
       background: #000;
@@ -354,7 +378,8 @@ body {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    padding: 80px 0;
+    padding-top: 150px;
+    padding-bottom: 80px;
 
     h2 {
       font-size: 40px;
@@ -386,9 +411,11 @@ body {
   }
 }
 .section05 {
+  background-color: $bg-color;
   .container {
-    position: relative;
     background-color: $bg-color;
+
+    position: relative;
     .bn-img {
       position: absolute;
       object-fit: cover;
@@ -434,5 +461,83 @@ body {
         }
       }
     }
+  }
+}
+.footer {
+  top: 330px;
+  height: 280px;
+  background-color: $bg-color;
+  position: relative;
+  .flogo {
+    position: absolute;
+    top: 80px;
+    left: 320px;
+  }
+  .info {
+    position: absolute;
+    top: 80px;
+    left: 450px;
+    .list {
+      display: flex;
+
+      li::after {
+        content: "|";
+        display: inline-block;
+        padding: 0 10px;
+        padding-bottom: 15px;
+        font-size: 15px;
+        font-weight: 500;
+      }
+      li:last-child:after {
+        display: none;
+      }
+    }
+    .info-box {
+      color: $sub-txt-color;
+      font-size: 14px;
+    }
+    .up {
+      padding-bottom: 5px;
+      display: flex;
+      dt:before {
+        content: "|";
+        display: inline-block;
+        padding: 0 10px;
+      }
+      dt:after {
+        content: ":";
+        display: inline-block;
+        padding: 0 10px;
+      }
+    }
+    .company {
+      display: flex;
+      dt:before {
+        content: none;
+      }
+    }
+    .down {
+      display: flex;
+      dt:after {
+        content: ":";
+        display: inline-block;
+        padding: 0 10px;
+      }
+      .mail {
+        display: flex;
+        dt::before {
+          content: "|";
+          display: inline-block;
+          padding: 0 10px;
+        }
+      }
+    }
+  }
+  .sns {
+    position: absolute;
+    display: flex;
+    right: 300px;
+    top: 80px;
+    gap: 10px;
   }
 }

@@ -32,7 +32,7 @@
     <script src="../js/main.js" defer></script>
   </head>
   <body>
-    <header class="header">
+    <header class="header active">
       <div class="top-bar">
         <ul class="bar">
           <li><a href="">HOME</a></li>
@@ -325,10 +325,57 @@
         </div>
         <div class="link">
           <a href="">NEWS</a>
-          <a href="">COUSTOMER</a>
+          <a href="">CUSTOMER</a>
         </div>
       </div>
     </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="flogo"><img src="../images/common/flogo.png" alt="" /></div>
+        <div class="info">
+          <ul class="list">
+            <li><a href="">개인정보보호정책</a></li>
+            <li><a href="">이메일무단수집거부</a></li>
+            <li><a href="">묻고답하기</a></li>
+          </ul>
+          <dl class="info-box">
+            <div class="up">
+              <div class="company">
+                <dt>회사</dt>
+                <dd>주식회사 긱(GIK CO.,LTD)</dd>
+              </div>
+              <dt>주소</dt>
+              <dd>서울특별시금천구가산디지털1로5,16층1601-1610호</dd>
+              <dt>사업자등록번호</dt>
+              <dd>2648151233</dd>
+            </div>
+            <div class="down">
+              <dt>TEL</dt>
+              <dd>02-2668-1888</dd>
+              <div class="mail">
+                <dt>EMAIL</dt>
+                <dd>gikcos@naver.com</dd>
+              </div>
+            </div>
+          </dl>
+        </div>
+      </div>
+      <div class="sns">
+        <li>
+          <a href=""><img src="../images/common/mf-icon01.png" alt="" /></a>
+        </li>
+        <li>
+          <a href=""><img src="../images/common/mf-icon02.png" alt="" /></a>
+        </li>
+        <li>
+          <a href=""><img src="../images/common/mf-icon03.png" alt="" /></a>
+        </li>
+        <li>
+          <a href=""><img src="../images/common/mf-icon04.png" alt="" /></a>
+        </li>
+      </div>
+    </footer>
 
     <script>
       const mainSlider = new Swiper(".main-visual .mask", {
@@ -337,6 +384,10 @@
         effect: "fade",
         fadeEffect: {
           crossFade: true,
+        },
+        autoplay: {
+          delay: 5000, // 5초마다 이동
+          disableOnInteraction: false,
         },
         pagination: {
           el: ".main-visual .swiper-pagination",
