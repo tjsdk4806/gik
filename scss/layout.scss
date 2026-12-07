@@ -290,7 +290,7 @@ body {
   }
 }
 .section04 {
-  height: 1020px;
+  height: 1150px;
   position: relative;
   background-color: $bg-color;
   overflow: hidden;
@@ -301,6 +301,8 @@ body {
     overflow: hidden;
   }
   .swiper-pagination {
+    margin-bottom: 120px;
+    background-color: $bg-color;
     .swiper-pagination-bullet-active {
       opacity: 1;
       background: #000;
@@ -380,6 +382,57 @@ body {
       font-size: 16px;
       font-weight: 400;
       color: $sub-txt-color;
+    }
+  }
+}
+.section05 {
+  .container {
+    position: relative;
+    background-color: $bg-color;
+    .bn-img {
+      position: absolute;
+      object-fit: cover;
+    }
+    .txt {
+      top: 120px;
+      color: #fff;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      h2 {
+        font-size: 26px;
+        font-weight: 500;
+      }
+      p {
+        font-size: 16px;
+        font-weight: 400;
+      }
+    }
+    .link {
+      display: flex;
+      position: absolute;
+      color: #fff;
+      top: 220px;
+      left: 635px;
+      a {
+        transition: all 0.25s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 300px;
+        padding: 15px 0;
+        margin: 0 10px;
+        border: 1px solid #fff;
+        font-size: 17px;
+        font-weight: 400;
+        &:hover {
+          background-color: #000;
+          color: #fff;
+          border-color: #363636;
+        }
+      }
     }
   }
 }

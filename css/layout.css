@@ -282,7 +282,7 @@ body {
 }
 
 .section04 {
-  height: 1020px;
+  height: 1150px;
   position: relative;
   background-color: #f2f2f2;
   overflow: hidden;
@@ -292,6 +292,10 @@ body {
   width: 1200px;
   margin: auto;
   overflow: hidden;
+}
+.section04 .swiper-pagination {
+  margin-bottom: 120px;
+  background-color: #f2f2f2;
 }
 .section04 .swiper-pagination .swiper-pagination-bullet-active {
   opacity: 1;
@@ -371,4 +375,55 @@ body {
   font-size: 16px;
   font-weight: 400;
   color: #888;
+}
+
+.section05 .container {
+  position: relative;
+  background-color: #f2f2f2;
+}
+.section05 .container .bn-img {
+  position: absolute;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.section05 .container .txt {
+  top: 120px;
+  color: #fff;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.section05 .container .txt h2 {
+  font-size: 26px;
+  font-weight: 500;
+}
+.section05 .container .txt p {
+  font-size: 16px;
+  font-weight: 400;
+}
+.section05 .container .link {
+  display: flex;
+  position: absolute;
+  color: #fff;
+  top: 220px;
+  left: 635px;
+}
+.section05 .container .link a {
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  padding: 15px 0;
+  margin: 0 10px;
+  border: 1px solid #fff;
+  font-size: 17px;
+  font-weight: 400;
+}
+.section05 .container .link a:hover {
+  background-color: #000;
+  color: #fff;
+  border-color: #363636;
 }
