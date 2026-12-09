@@ -114,7 +114,7 @@ body {
   }
 }
 .main-visual {
-  height: 100%;
+  padding-top: 130px;
   width: 100%;
   object-fit: cover;
   overflow: hidden;
@@ -132,20 +132,22 @@ body {
   .info {
     position: absolute;
     align-items: center;
-    margin-top: 250px;
+    margin-top: 230px;
     margin-left: 180px;
     color: #000;
     .txt-up {
       display: flex;
-      margin: 10px 0;
-      font-size: 68px;
+      justify-content: center;
+      margin-bottom: 15px;
+      font-size: 70px;
       h2 {
         font-weight: 700;
       }
     }
     p {
-      font-size: 17px;
-      margin-bottom: 40px;
+      font-size: 20px;
+      margin-bottom: 50px;
+      font-weight: 500;
     }
     .btn {
       color: #fff;
@@ -161,7 +163,7 @@ body {
   }
   .swiper-pagination {
     left: 880px;
-    top: 650px;
+    top: 750px;
     .swiper-pagination-bullet {
       width: 10px;
       height: 10px;
@@ -174,7 +176,6 @@ body {
       opacity: 1;
       background: #fff;
       color: #000;
-      transform: scale(1.2);
     }
   }
 }
@@ -233,6 +234,9 @@ body {
 }
 
 .section02 {
+  height: 600px;
+  background-image: url(../images/main/bg-img.jpg);
+  background-attachment: fixed;
   padding-top: 30px;
   position: relative;
   img {
@@ -268,7 +272,8 @@ body {
     border-radius: 10px;
     transition: 0.3s;
     &:hover {
-      background-color: $sub-txt-color;
+      background-color: #000;
+      color: #fff;
     }
   }
 }
@@ -293,6 +298,7 @@ body {
   }
   .txt {
     margin-left: 50px;
+    line-height: 1.2;
     h2 {
       font-size: 50px;
       font-weight: 700;
@@ -302,7 +308,8 @@ body {
       font-size: 17px;
       font-weight: 400;
       color: $sub-txt-color;
-      margin-bottom: 35px;
+      margin-bottom: 40px;
+      margin-top: 30px;
     }
     a {
       font-size: 15px;
@@ -333,7 +340,10 @@ body {
     overflow: hidden;
   }
   .swiper-pagination {
-    margin-top: 10px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
     margin-bottom: 160px;
     background-color: $bg-color;
     bottom: 200px;
@@ -510,21 +520,18 @@ body {
     .up {
       padding-bottom: 5px;
       display: flex;
-      dt:before {
+      dd::after {
         content: "|";
         display: inline-block;
         padding: 0 10px;
+      }
+      dd:last-child:after {
+        display: none;
       }
       dt:after {
         content: ":";
         display: inline-block;
         padding: 0 10px;
-      }
-    }
-    .company {
-      display: flex;
-      dt:before {
-        content: none;
       }
     }
     .down {
@@ -534,13 +541,13 @@ body {
         display: inline-block;
         padding: 0 10px;
       }
-      .mail {
-        display: flex;
-        dt::before {
-          content: "|";
-          display: inline-block;
-          padding: 0 10px;
-        }
+      dd::after {
+        content: "|";
+        display: inline-block;
+        padding: 0 10px;
+      }
+      dd:last-child:after {
+        display: none;
       }
     }
   }

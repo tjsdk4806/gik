@@ -107,7 +107,7 @@ body {
 }
 
 .main-visual {
-  height: 100%;
+  padding-top: 130px;
   width: 100%;
   -o-object-fit: cover;
      object-fit: cover;
@@ -127,21 +127,23 @@ body {
 .main-visual .info {
   position: absolute;
   align-items: center;
-  margin-top: 250px;
+  margin-top: 230px;
   margin-left: 180px;
   color: #000;
 }
 .main-visual .info .txt-up {
   display: flex;
-  margin: 10px 0;
-  font-size: 68px;
+  justify-content: center;
+  margin-bottom: 15px;
+  font-size: 70px;
 }
 .main-visual .info .txt-up h2 {
   font-weight: 700;
 }
 .main-visual .info p {
-  font-size: 17px;
-  margin-bottom: 40px;
+  font-size: 20px;
+  margin-bottom: 50px;
+  font-weight: 500;
 }
 .main-visual .info .btn {
   color: #fff;
@@ -156,7 +158,7 @@ body {
 }
 .main-visual .swiper-pagination {
   left: 880px;
-  top: 650px;
+  top: 750px;
 }
 .main-visual .swiper-pagination .swiper-pagination-bullet {
   width: 10px;
@@ -170,7 +172,6 @@ body {
   opacity: 1;
   background: #fff;
   color: #000;
-  transform: scale(1.2);
 }
 
 .section01 .main-txt {
@@ -224,6 +225,9 @@ body {
 }
 
 .section02 {
+  height: 600px;
+  background-image: url(../images/main/bg-img.jpg);
+  background-attachment: fixed;
   padding-top: 30px;
   position: relative;
 }
@@ -260,7 +264,8 @@ body {
   transition: 0.3s;
 }
 .section02 a:hover {
-  background-color: #888;
+  background-color: #000;
+  color: #fff;
 }
 
 .section03 {
@@ -283,6 +288,7 @@ body {
 }
 .section03 .txt {
   margin-left: 50px;
+  line-height: 1.2;
 }
 .section03 .txt h2 {
   font-size: 50px;
@@ -293,7 +299,8 @@ body {
   font-size: 17px;
   font-weight: 400;
   color: #888;
-  margin-bottom: 35px;
+  margin-bottom: 40px;
+  margin-top: 30px;
 }
 .section03 .txt a {
   font-size: 15px;
@@ -323,7 +330,10 @@ body {
   overflow: hidden;
 }
 .section04 .swiper-pagination {
-  margin-top: 10px;
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
   margin-bottom: 160px;
   background-color: #f2f2f2;
   bottom: 200px;
@@ -502,21 +512,18 @@ body {
   padding-bottom: 5px;
   display: flex;
 }
-.footer .info .up dt:before {
+.footer .info .up dd::after {
   content: "|";
   display: inline-block;
   padding: 0 10px;
+}
+.footer .info .up dd:last-child:after {
+  display: none;
 }
 .footer .info .up dt:after {
   content: ":";
   display: inline-block;
   padding: 0 10px;
-}
-.footer .info .company {
-  display: flex;
-}
-.footer .info .company dt:before {
-  content: none;
 }
 .footer .info .down {
   display: flex;
@@ -526,13 +533,13 @@ body {
   display: inline-block;
   padding: 0 10px;
 }
-.footer .info .down .mail {
-  display: flex;
-}
-.footer .info .down .mail dt::before {
+.footer .info .down dd::after {
   content: "|";
   display: inline-block;
   padding: 0 10px;
+}
+.footer .info .down dd:last-child:after {
+  display: none;
 }
 .footer .sns {
   position: absolute;
