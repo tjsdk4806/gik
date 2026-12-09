@@ -43,7 +43,6 @@ body {
   text-align: center;
 }
 .header .top-bar .bar a {
-  display: inline-block;
   align-items: center;
   display: inline-flex;
   height: 25px;
